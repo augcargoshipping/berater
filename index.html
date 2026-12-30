@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Berater — Launching soon</title>
+    <meta
+      name="description"
+      content="Berater Company Limited is an advisory firm in Accra. We are launching soon."
+    />
+    <meta name="theme-color" content="#0E1031" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="field" aria-hidden="true">
+      <svg viewBox="0 0 640 900" preserveAspectRatio="xMaxYMid slice">
+        <polygon fill="#171a40" points="20,0 430,450 20,900 145,900 555,450 145,0" />
+        <polygon fill="#10122e" points="150,0 545,450 150,900 245,900 640,450 245,0" />
+      </svg>
+    </div>
+
+    <div class="page">
+      <header>
+        <img
+          class="logo"
+          src="assets/logo-reversed.png"
+          width="1574"
+          height="394"
+          alt="Berater"
+        />
+      </header>
+
+      <main class="main" id="main">
+        <p class="status"><span class="spark" aria-hidden="true"></span> Launching soon</p>
+        <h1>We are opening.</h1>
+        <hr class="rule" />
+        <p class="lede">
+          Berater Company Limited is an advisory firm in Accra. You have found us.
+          We are preparing to open.
+        </p>
+        <p class="belief">Growth is a decision, not an accident.</p>
+
+        <form class="notify" id="notify">
+          <label for="email">Ask to be told when we open</label>
+          <div class="row">
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="Email address"
+              required
+            />
+            <button type="submit">Notify me</button>
+          </div>
+          <p class="note" id="note" role="status"></p>
+        </form>
+      </main>
+
+      <footer class="footer">
+        <a href="tel:+233244629906">024 462 9906</a>
+        <a href="mailto:info@theberater.com">info@theberater.com</a>
+        <span class="domain">www.theberater.com</span>
+        <span>Accra, Ghana</span>
+      </footer>
+    </div>
+
+    <script>
+      const form = document.getElementById("notify");
+      const note = document.getElementById("note");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const email = new FormData(form).get("email").toString().trim();
+        const subject = "Tell me when Berater launches";
+        const body = `Please tell me when Berater launches.\n\nMy email: ${email}`;
+        note.textContent =
+          "Your email app should open a note to info@theberater.com. If it does not, write to us directly.";
+        window.location.href = `mailto:info@theberater.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      });
+    </script>
+  </body>
+</html>
