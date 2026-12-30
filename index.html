@@ -3,84 +3,163 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Berater — Launching soon</title>
+    <title>Berater — We're launching soon</title>
     <meta
       name="description"
-      content="Berater Company Limited is an advisory firm in Accra. We are launching soon."
+      content="We're building something purposeful. Berater Company Limited's new website is on its way."
     />
-    <meta name="theme-color" content="#0E1031" />
+    <meta name="theme-color" content="#071433" />
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <span class="corner corner-tl" aria-hidden="true"></span>
+    <span class="corner corner-br" aria-hidden="true"></span>
 
-    <div class="field" aria-hidden="true">
-      <svg viewBox="0 0 640 900" preserveAspectRatio="xMaxYMid slice">
-        <polygon fill="#171a40" points="20,0 430,450 20,900 145,900 555,450 145,0" />
-        <polygon fill="#10122e" points="150,0 545,450 150,900 245,900 640,450 245,0" />
-      </svg>
-    </div>
+    <div class="shell">
+      <header class="header">
+        <a class="brand" href="#main">
+          <img
+            class="logo"
+            src="assets/logo-reversed.png"
+            width="1574"
+            height="394"
+            alt="Berater"
+          />
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span class="brand-name">Company Limited</span>
+        </a>
 
-    <div class="page">
-      <header>
-        <img
-          class="logo"
-          src="assets/logo-reversed.png"
-          width="1574"
-          height="394"
-          alt="Berater"
-        />
+        <a class="contact-link" href="mailto:info@theberater.com">
+          Contact <span aria-hidden="true">→</span>
+        </a>
+
+        <button
+          class="menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-panel"
+        >
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="visually-hidden">Open menu</span>
+        </button>
       </header>
 
-      <main class="main" id="main">
-        <p class="status"><span class="spark" aria-hidden="true"></span> Launching soon</p>
-        <h1>We are opening.</h1>
-        <hr class="rule" />
-        <p class="lede">
-          Berater Company Limited is an advisory firm in Accra. You have found us.
-          We are preparing to open.
-        </p>
-        <p class="belief">Growth is a decision, not an accident.</p>
+      <div class="menu-panel" id="menu-panel" hidden>
+        <a href="mailto:info@theberater.com">Get in touch</a>
+        <a href="mailto:info@theberater.com">info@theberater.com</a>
+        <a href="tel:+233244629906">024 462 9906</a>
+      </div>
 
-        <form class="notify" id="notify">
-          <label for="email">Ask to be told when we open</label>
-          <div class="row">
-            <input
-              id="email"
-              name="email"
-              type="email"
-              autocomplete="email"
-              placeholder="Email address"
-              required
-            />
-            <button type="submit">Notify me</button>
+      <svg class="arrow" viewBox="0 0 420 560" aria-hidden="true">
+        <polygon
+          fill="#1a4d9e"
+          points="78,248 210,58 342,248 286,248 286,520 134,520 134,248"
+        />
+      </svg>
+
+      <main class="stage" id="main">
+        <div class="copy">
+          <span class="tick" aria-hidden="true"></span>
+          <h1>
+            <span class="line">We&rsquo;re</span>
+            <span class="line">launching</span>
+            <span class="line soon">soon</span>
+          </h1>
+          <p class="lede">
+            We&rsquo;re building something purposeful.<br />
+            Our new website is on its way.
+          </p>
+          <a class="cta" href="mailto:info@theberater.com">
+            Get in touch <span aria-hidden="true">→</span>
+          </a>
+          <p class="mail">
+            <span class="mail-rule" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                d="M3.5 6.5h17v11h-17z"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                d="m4 7 8 6 8-6"
+              />
+            </svg>
+            <a href="mailto:info@theberater.com">info@theberater.com</a>
+          </p>
+          <div class="socials socials-inline">
+            <a class="social" href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.8 3.4a2 2 0 1 0 .02 4 2 2 0 0 0-.02-4ZM3.3 8.8h3.1v11.7H3.3V8.8Zm5.1 0h3v1.6h.04c.42-.8 1.44-1.64 2.96-1.64 3.17 0 3.76 2.08 3.76 4.79v6.95h-3.1v-6.16c0-1.47-.03-3.36-2.05-3.36-2.05 0-2.36 1.6-2.36 3.25v6.27H8.4V8.8Z"/></svg>
+            </a>
+            <a class="social" href="https://x.com" aria-label="X" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m14.7 10.3 6.7-7.3h-1.6l-5.8 6.4L9.2 3H3.5l7 10.1L3.5 21h1.6l6.2-6.8L14.8 21h5.7l-7.3-10.7Zm-2.2 2.4-.7-1L6.2 4.9h2.4l4.5 6.3.7 1 5.9 8.2h-2.4l-4.8-6.7Z"/></svg>
+            </a>
+            <a class="social" href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.2s0-3.1-.4-4.5c-.2-.8-.9-1.5-1.7-1.7C18.4 5.6 12 5.6 12 5.6s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 9.1 2 12.2 2 12.2s0 3.1.4 4.5c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.4.4-4.5.4-4.5ZM10 15.2V9.2l5.2 3-5.2 3Z"/></svg>
+            </a>
           </div>
-          <p class="note" id="note" role="status"></p>
-        </form>
+        </div>
+        <img
+          class="building"
+          src="assets/building.jpg"
+          width="430"
+          height="286"
+          alt=""
+        />
       </main>
 
       <footer class="footer">
-        <a href="tel:+233244629906">024 462 9906</a>
-        <a href="mailto:info@theberater.com">info@theberater.com</a>
-        <span class="domain">www.theberater.com</span>
-        <span>Accra, Ghana</span>
+        <div class="footer-id">
+          <span>Berater Company Limited</span>
+          <span class="footer-rule" aria-hidden="true"></span>
+        </div>
+        <div class="socials socials-footer">
+          <a class="social" href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.8 3.4a2 2 0 1 0 .02 4 2 2 0 0 0-.02-4ZM3.3 8.8h3.1v11.7H3.3V8.8Zm5.1 0h3v1.6h.04c.42-.8 1.44-1.64 2.96-1.64 3.17 0 3.76 2.08 3.76 4.79v6.95h-3.1v-6.16c0-1.47-.03-3.36-2.05-3.36-2.05 0-2.36 1.6-2.36 3.25v6.27H8.4V8.8Z"/></svg>
+          </a>
+          <a class="social" href="https://x.com" aria-label="X" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m14.7 10.3 6.7-7.3h-1.6l-5.8 6.4L9.2 3H3.5l7 10.1L3.5 21h1.6l6.2-6.8L14.8 21h5.7l-7.3-10.7Zm-2.2 2.4-.7-1L6.2 4.9h2.4l4.5 6.3.7 1 5.9 8.2h-2.4l-4.8-6.7Z"/></svg>
+          </a>
+          <a class="social" href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.2s0-3.1-.4-4.5c-.2-.8-.9-1.5-1.7-1.7C18.4 5.6 12 5.6 12 5.6s-6.4 0-7.9.4c-.8.2-1.5.9-1.7 1.7C2 9.1 2 12.2 2 12.2s0 3.1.4 4.5c.2.8.9 1.5 1.7 1.7 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.9 1.7-1.7.4-1.4.4-4.5.4-4.5ZM10 15.2V9.2l5.2 3-5.2 3Z"/></svg>
+          </a>
+        </div>
       </footer>
     </div>
 
     <script>
-      const form = document.getElementById("notify");
-      const note = document.getElementById("note");
+      const menu = document.querySelector(".menu");
+      const panel = document.getElementById("menu-panel");
+      const label = menu.querySelector(".visually-hidden");
 
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const email = new FormData(form).get("email").toString().trim();
-        const subject = "Tell me when Berater launches";
-        const body = `Please tell me when Berater launches.\n\nMy email: ${email}`;
-        note.textContent =
-          "Your email app should open a note to info@theberater.com. If it does not, write to us directly.";
-        window.location.href = `mailto:info@theberater.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      function setMenu(open) {
+        menu.setAttribute("aria-expanded", String(open));
+        panel.hidden = !open;
+        label.textContent = open ? "Close menu" : "Open menu";
+      }
+
+      menu.addEventListener("click", () => {
+        setMenu(menu.getAttribute("aria-expanded") !== "true");
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setMenu(false);
+      });
+
+      panel.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setMenu(false));
       });
     </script>
   </body>
